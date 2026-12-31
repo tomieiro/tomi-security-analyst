@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tomi Security Analyst"
+  short_description: "Profile, read, check CVEs, and rank security findings"
+  default_prompt: "Use $tomi-security-analyst to run a security review of this repository and list the findings from highest to lowest severity."
